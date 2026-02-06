@@ -91,3 +91,4 @@ Detailed below is documentation for my sourdough journey.
    - Proofed for closer to 90 minutes
      - dough was still springy
    - Used a brush to coat the boule with water
+   - after 25 minutes uncovered, the lip of the tear was burnt and the inside only read 200F so I pulled it out
